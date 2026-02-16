@@ -19,3 +19,12 @@ Software Developer specializing in full-stack web development with strong experi
 - Git & GitHub
 - Clean Code & SOLID Principles
 
+
+#### Soft Skills
+- Analytical & Problem-Solving Mindset
+- Strong Communication Skills
+- Continuous Learning & Self-Driven
+- Attention to Detail
+- Mentorship & Teaching Ability
+- Team Collaboration
+- Adaptability & Growth-Oriented Thinking
