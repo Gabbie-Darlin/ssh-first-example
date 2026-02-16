@@ -7,7 +7,6 @@
 **Brief:**
 Software Developer specializing in full-stack web development with strong experience in JavaScript and Python. Skilled in building scalable RESTful and GraphQL APIs
 
-<<<<<<< HEAD
 ---
 
 #### Hard Skills
@@ -20,8 +19,3 @@ Software Developer specializing in full-stack web development with strong experi
 - Git & GitHub
 - Clean Code & SOLID Principles
 
-=======
-
-
----
->>>>>>> 8da45917744d87bf242a9aeb58e702cd689bc8b0
