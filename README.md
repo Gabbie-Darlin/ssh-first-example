@@ -2,6 +2,13 @@
 #### Software Developer
 ##### 📍 Ghana
 
+---
+
+**Brief:**
+Software Developer specializing in full-stack web development with strong experience in JavaScript and Python. Skilled in building scalable RESTful and GraphQL APIs
+
+---
+
 #### Hard Skills
 - Full-Stack Web Development (JavaScript, Python)
 - RESTful & GraphQL API Design
@@ -11,12 +18,4 @@
 - Authentication & Authorization (JWT)
 - Git & GitHub
 - Clean Code & SOLID Principles
-
----
-
-**Brief:**
-Software Developer specializing in full-stack web development with strong experience in JavaScript and Python. Skilled in building scalable RESTful and GraphQL APIs
-
-
----
 
